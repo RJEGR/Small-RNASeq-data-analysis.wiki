@@ -1,9 +1,16 @@
-# Main (edit)
-- [1) Make a quick view of the meta data:](#1--make-a-quick-view-of-the-meta-data-)
-- [2) Run Trimmomatic](#2--run-trimmomatic)
-- [3) Test genome-guide assembly (hisat2)](#3--test-genome-guide-assembly--hisat2-)
-- [4) StringTie](#4--stringtie)
-  * [4.1) Assembly quality](#41--assembly-quality)
-  * [4.2) Transrate](#42--transrate)
-- [5) Annotation](#5--annotation)
-- [6) Quantification](#6--quantification)
+Markdown for microRNA analysis
+This repository contains notes for the installation and execution of bioinformatics tools as well as a code-lab scripts associated with a project for small RNA analysis of a non-model specie. It is not a final version of reproducible workflow, so use with discretion.
+
+# Author
+Ricardo Gomez-Reyes
+
+## Contents
+- [Step 1) Quality assess and cleaning step](https://github.com/RJEGR/Small-RNASeq-data-analysis/blob/master/A_UPSTREAM/PREPROCESSING.md)
+- [Step 2) Databases curation](https://github.com/RJEGR/Small-RNASeq-data-analysis/blob/master/A_UPSTREAM/DATABASES.md)
+- [Step 3) Non redundant loci](https://github.com/RJEGR/Small-RNASeq-data-analysis/tree/master/B_srna_loci_finder)
+- [Step 4) MicroRNA databases processing](https://github.com/RJEGR/Small-RNASeq-data-analysis/tree/master/MICRORNA_DB)
+- [Step 5) Small RNAs assembly, annotation and quantification](https://github.com/RJEGR/Small-RNASeq-data-analysis/blob/master/A_UPSTREAM/SHORTSTACKS4.md)
+- Step 6) Functional regulatory prediction
+  - [Step 6.1](https://github.com/RJEGR/Small-RNASeq-data-analysis/blob/master/A_UPSTREAM/FUNCTIONAL_PREDICTION.md)
+  - [Step 6.2](https://github.com/RJEGR/Small-RNASeq-data-analysis/tree/master/C_srna_regulatory_function)
+- [Step 7) MicroRNA Expression Analysis](https://github.com/RJEGR/Small-RNASeq-data-analysis/tree/master/E_expression_analysis)
